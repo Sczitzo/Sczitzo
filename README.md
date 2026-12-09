@@ -8,7 +8,7 @@
 
 Draftr is a free, MIT open-source offline voice dictation and local writing app for 64-bit Windows 10 and 11. Hold **Right Ctrl** to dictate into any window, record bot-free meeting notes, transcribe audio files, and refine prompts locally without cloud subscriptions or a GPU.
 
-- **Fast local CPU dictation:** `36 ms` median paste latency and `497.7 MB` active RAM on Windows 11 ([measured benchmarks](https://github.com/Sczitzo/Draftr/blob/main/tools/benchmark/README.md)).
+- **Fast local CPU dictation:** `78 ms` median paste latency, `2.9%` word error rate, and `526.0 MB` active RAM on Windows 11 ([v1.16.0 benchmarks](https://sczitzo.github.io/Draftr/#benchmarks)).
 - **Clipboard safe:** Preserves and restores your previous clipboard contents (`15/15` tested) and keeps blocked pastes in Recovery.
 - **Bot-free meeting notes & file import:** Records mic and system audio locally via Windows WASAPI and transcribes WAV, MP3, M4A, FLAC, WMA, AAC, and MP4 tracks offline.
 - **Local AI & automation:** Optional built-in local LLM, Ollama, or your own API key powers Prompt Lab, Rewrite text, Command Mode, and Ask Screen, alongside headless `draftr-cli.exe` and `Draftr.exe mcp`.
